@@ -1,7 +1,3 @@
-# ESP_VS1053_Library WIKI!
-
-## Tested and compatible boards
-
 I wish this list grows constantly. 
 
 **If you use** the [ESP_VS1053_Library](https://github.com/baldram/ESP_VS1053_Library), **please share the details about your hardware**.
