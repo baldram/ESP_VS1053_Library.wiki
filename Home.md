@@ -1,6 +1,6 @@
-Welcome to the ESP_VS1053_Library wiki!
+# ESP_VS1053_Library WIKI!
 
-# ESP_VS1053_Library tested and compatible boards
+## Tested and compatible boards
 
 I wish this list grows constantly. 
 
